@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/3fe92xo_6qbtm.css","style"]
+:HL["/_next/static/media/707978d2a38e183d-s.p.1w_qz2ahumqmz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/799f576f635fbc5d-s.p.26dzwnyux7jpa.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Boska_Black.p.1r954b1uz-vv_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"(ar)","h":112,"c":"$Q2"}]]
+0:{"b":"cAZYu49bst5azzl2YDOuW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

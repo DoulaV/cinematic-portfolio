@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://www.akadoola.com
+Sitemap: https://www.akadoola.com/sitemap.xml
